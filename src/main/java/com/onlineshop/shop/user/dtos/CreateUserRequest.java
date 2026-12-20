@@ -6,6 +6,9 @@ import lombok.Data;
 
 import java.util.Collection;
 
+/**
+ * Carries the profile, login credentials, and roles supplied when creating a user.
+ */
 @Data
 public class CreateUserRequest {
     private String firstName;

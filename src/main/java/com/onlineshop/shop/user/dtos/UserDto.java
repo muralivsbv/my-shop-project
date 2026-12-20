@@ -7,6 +7,9 @@ import lombok.Data;
 
 import java.util.List;
 
+/**
+ * Represents user details returned by the API, including associated orders and cart.
+ */
 @Data
 public class UserDto {
     private Long id;
